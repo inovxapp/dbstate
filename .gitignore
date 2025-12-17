@@ -1,5 +1,8 @@
 
 /vendor
+/.idea
+/.vscode
+.DS_Store
 composer.phar
 .env.testing
 phpunit.xml
