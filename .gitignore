@@ -1,0 +1,6 @@
+
+/vendor
+composer.phar
+.env.testing
+phpunit.xml
+composer.lock
